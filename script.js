@@ -314,7 +314,7 @@ document.addEventListener('DOMContentLoaded', () => {
             try {
                 // Prepare form data WITH SANITIZATION
                 const formData = {
-                    to_name: "Dr. Ibnouf",
+                    to_name: "Epidural Team",
                     to_email: "epidural@ibnouf.me",
                     from_name: sanitizeForEmailJS(form.user_name.value) || 'Anonymous',
                     from_email: sanitizeForEmailJS(form.user_email.value),
